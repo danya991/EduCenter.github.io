@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Образовательный центр | Курсы программирования, дизайна и маркетинга</title>
+    <meta name="description" content="Образовательный центр: курсы Web-разработки, дизайна, маркетинга. Опытные преподаватели, удобный формат обучения. Запишитесь на курс!">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Подключаем шрифт Google Fonts для современного вида -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ШАПКА САЙТА (HEADER) -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#">🎓 Edu<span>Center</span></a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#courses">Курсы</a></li>
+                    <li><a href="#teachers">Преподаватели</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO-БЛОК (ПРИВЕТСТВИЕ) -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Образовательный центр <span class="highlight">будущего</span></h1>
+                    <p>Практические курсы от действующих экспертов. Стань востребованным специалистом за 3-6 месяцев.</p>
+                    <a href="#courses" class="btn btn-primary">Начать обучение →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ КУРСОВ С ФИЛЬТРАЦИЕЙ -->
+        <section id="courses" class="courses">
+            <div class="container">
+                <h2 class="section-title">Наши образовательные программы</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Все курсы</button>
+                    <button class="filter-btn" data-filter="web">💻 Web-разработка</button>
+                    <button class="filter-btn" data-filter="design">🎨 Дизайн</button>
+                    <button class="filter-btn" data-filter="marketing">📈 Маркетинг</button>
+                </div>
+                <div class="courses-grid" id="coursesGrid">
+                    <!-- Карточки курсов будут вставлены через JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ ПРЕПОДАВАТЕЛЕЙ -->
+        <section id="teachers" class="teachers">
+            <div class="container">
+                <h2 class="section-title">Наши преподаватели</h2>
+                <p class="section-subtitle">Действующие профессионалы из ведущих IT-компаний и агентств</p>
+                <div class="teachers-grid" id="teachersGrid">
+                    <!-- Карточки преподавателей вставляет JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ ФОРМЫ ЗАПИСИ -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h2>Запишитесь на курс</h2>
+                        <p>Оставьте заявку, и наш менеджер свяжется с вами в течение 15 минут. Поможем подобрать программу под ваш уровень.</p>
+                        <div class="contact-details">
+                            <p>📞 +7 (999) 123-45-67</p>
+                            <p>✉️ info@edu-center.ru</p>
+                            <p>📍 г. Нижний Новгород, ул. Ленина, д. 10</p>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Номер телефона</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="course">Выберите курс</label>
+                            <select id="course" name="course">
+                                <option value="">— Выберите из списка —</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-submit">Отправить заявку</button>
+                        <p class="form-note">Нажимая на кнопку, вы соглашаетесь с политикой обработки данных</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ПОДВАЛ (FOOTER) -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Образовательный центр "EduCenter". Все права защищены.</p>
+            <p>Курсовая работа студента группы ИСПк-023</p>
+        </div>
+    </footer>
+
+    <!-- Подключаем JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
